@@ -5,6 +5,8 @@ NOTES: 0.25 brings technically breaking changes, which should not affect
 most users. I recommend using smart constructors and {} matching syntax
 whenever possible when interacting with aws types.
 
+-   0.25.3
+    - Switch from memory to ram to allow building with http-client-tls 0.4.x
 -   0.25.2
     - S3: Add RestoreObject command
 -   0.25.1
@@ -15,6 +17,7 @@ whenever possible when interacting with aws types.
     - Switch from no longer maintained cryptonite to crypton.
     - Removed support for building with network-2.x, and removed the
       NetworkBSD build flag.
+
 
 0.24 series
 -----------

@@ -29,7 +29,7 @@ mkDerivation {
     quickcheck-instances resourcet tagged tasty tasty-hunit
     tasty-quickcheck text time transformers transformers-base
   ];
-  homepage = "http://github.com/aristidb/aws";
+  homepage = "http://github.com/haskell-pkg-janitors/aws";
   description = "Amazon Web Services (AWS) for Haskell";
   license = stdenv.lib.licenses.bsd3;
 }

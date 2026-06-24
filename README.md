@@ -20,7 +20,7 @@ clone of the `aws` repository, and install it from inside the source
 directory:
 
 ``` {.bash}
-$ git clone https://github.com/aristidb/aws.git
+$ git clone https://github.com/haskell-pkg-janitors/aws.git
 $ cd aws
 $ cabal install
 ```
@@ -115,7 +115,7 @@ See CHANGELOG
 Resources
 =========
 
--   [aws on Github](https://github.com/aristidb/aws)
+-   [aws on Github](https://github.com/haskell-pkg-janitors/aws)
 -   [aws on Hackage](http://hackage.haskell.org/package/aws) (includes
     reference documentation)
 -   [Official Amazon Web Services website](http://aws.amazon.com/)
