@@ -5,6 +5,9 @@ NOTES: 0.25 brings technically breaking changes, which should not affect
 most users. I recommend using smart constructors and {} matching syntax
 whenever possible when interacting with aws types.
 
+-   0.25.4
+    - Increase lower bound on crypton to >= 1.1 to avoid build failure
+      with crypton version too old to use ram. Thanks, sterni.
 -   0.25.3
     - Switch from memory to ram to allow building with http-client-tls 0.4.x
 -   0.25.2
